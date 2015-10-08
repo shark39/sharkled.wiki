@@ -1,16 +1,18 @@
 Welcome to the sharkled wiki!
 
 
-# System Components
+## System Components
 
 `
-WS2812b LED Stripe ----- rasperry pi ------ app
+WS2812b LED Stripe ----- rasperry pi + website
+
 `
 
 
-# Hardware
+
+## Hardware
 (links zu Komponenten ergänzen)
 
 
-# Links
+## Links
 * rasperry ws2812 lib https://github.com/jgarff/rpi_ws281x
