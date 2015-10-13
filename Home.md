@@ -16,3 +16,10 @@ WS2812b LED Stripe ----- rasperry pi + website
 
 ## Links
 * rasperry ws2812 lib https://github.com/jgarff/rpi_ws281x
+
+
+## Dev
+connect via Remotedesktop
+Computer: 192.168.0.16
+user: pi
+pwd: raspberry
